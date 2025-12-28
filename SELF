@@ -1,0 +1,16 @@
+<html>
+  <head>
+    <title>MySelf</title>
+  </head>
+  <body>
+    <h1>Kelvin Cookie Company</h1>
+    <p>
+      Deliciousness in every bite! Every cookie made at the Kelvin Cookie
+      Company is crafted with only the finest ingredients. Butter from grass fed
+      cows. Unbleached flour with the best flavour and textures. Organic sugar
+      only from india. Eggs from chickens that listen to classical music. Even
+      our water is special that we hike up to retrieve. Baking is our passion
+      and we take it very seriously
+    </p>
+  </body>
+</html>
